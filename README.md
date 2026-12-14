@@ -122,5 +122,3 @@ In **Save Articles**, use **File → Open** to list articles, select one, edit i
 | Cannot connect to the database | SQL Server is running, TCP/IP is enabled and `db.properties` is correct |
 | Login failed for user | SQL Server Authentication is enabled and the account has access to `ARTICLES` |
 | Images or export not found | The working directory is `ArticleManager` |
- 
-Claude finished the response
